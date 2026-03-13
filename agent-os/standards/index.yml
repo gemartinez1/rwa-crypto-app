@@ -1,0 +1,13 @@
+root:
+  api:
+    description: Route structure, pagination, caching, and error handling
+  coding-style:
+    description: Python async conventions, service pattern, and naming rules
+  database:
+    description: SQLAlchemy model rules, query patterns, and session usage
+  frontend:
+    description: Next.js structure, Tailwind light theme, and API integration
+  ingestion:
+    description: XRPL parser, indexer, normalizer, and classifier conventions
+  testing:
+    description: SQLite fixtures, Redis mocking, and pytest-asyncio setup
